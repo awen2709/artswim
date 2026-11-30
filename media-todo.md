@@ -9,11 +9,16 @@ Everything listed below was **not** confidently matched, so nothing was embedded
 Video embeds:
 - `figures/kipnus.html` — YouTube `0t25UK_885o` ("SwimRVA Artistic Swimming KIPNUS")
 - `figures/surface-prawn.html` — YouTube `mzQY6oPvIU4` ("FINA 12&Under Group 1 Figure - Surface Prawn")
-- `elements/butterfly-hybrid.html` — YouTube `35Bu04Ijj_0`
-- `elements/two-fouette-rotations.html` — YouTube `QKHlRBSdiiE`
-- `elements/flying-fish-hybrid-spinning.html` — YouTube `cFAdbUkorFw`
-- `elements/vertical-full-twist.html` — YouTube `oVuipt2OXxs`
-- `elements/rocket-split-twirl-hybrid.html` — YouTube `wZ-_K6bXpdE`
+- `elements/fouette-540-helicopter.html` — YouTube `axvM1nKElrc`
+- `elements/fouette-360-helicopter.html` — YouTube `A8DuSKEHPU8`
+- `elements/cyclone-full-twist.html` — YouTube `i5TCQwqP6xQ`
+- `elements/cyclone-half-twist.html` — YouTube `93r_pRN10fs`
+- `elements/thrust-spin-360.html` — YouTube `te8yRoHr0qE`
+- `elements/thrust-spin-180.html` — YouTube `FQm1cXYqYLs`
+- `elements/rocket-split-spin-360.html` — YouTube `g3w7eV8Mo8E`
+- `elements/rocket-split-spin-180.html` — YouTube `h_1iPGeFG34`
+- `elements/elaris-pattern-change-combined-spin-720.html` — YouTube `PBhFYIv4FXs`
+- `elements/elaris-pattern-change-combined-spin-360.html` — YouTube `71DtiKTU7TM`
 - `elements/combined-spin-720.html` — YouTube `Zii-D8ImbmE`
 - `elements/fishtail-knight-duet-720.html` — YouTube `0AodvkHYCfc`
 - `elements/fishtail-half-twist.html` — YouTube `Xwyp_0L3Y3k`
@@ -49,7 +54,7 @@ The 11-figure still-image gap below is now closed. The actual fix: the official 
 |---|---|---|---|
 | Blossom Walkout | `figures/blossom-walkout.html` | video | Still open. Candidate found but incomplete: "Blossom \| Artistic Swimming Figures" — https://www.youtube.com/watch?v=HxGgAPUgizk — only demonstrates the "Blossom" half of the name; no video found covering the "Walkout" continuation as one clip (consistent with "Walkout Front" being a generic exit movement, not its own figure — see above). |
 
-## Elements — still images: RESOLVED for 16 of the 18 that had no video
+## Elements — still images: 16 of 18 original no-video gaps resolved
 
 None of these had a matching YouTube video from the "Artistic Swimming Figures" channel (the earlier search notes for each are preserved in git history if needed). But the same trick that closed the figures gap above applies here too: World Aquatics publishes an official, compact **Technical Required Elements sheet** per category — `2024_AQUA_TRE_SHEETS_v2.pdf` (`resources.fina.org/fina/document/2024/01/30/ea4f5385-fef5-4a27-96a9-1b6a73e75846/2024_AQUA_TRE_SHEETS_v2.pdf`, 8 pages: Solo/Duet/Mixed Duet/Team, "As per AS rules released 1 January 2024") — with a small diagram + DD + full description for every lettered element variant (1A/1B, 2A/2B, etc.). Downloaded, each element's header located precisely via PyMuPDF text-position search, cropped to its own cell (two elements share each page row), and saved into `assets/`. Every match below was confirmed against this site's own already-recorded DD and/or element code (e.g. this page's "2A" badge matching the sheet's "2A" cell) — not just the name.
 
@@ -71,11 +76,11 @@ None of these had a matching YouTube video from the "Artistic Swimming Figures" 
 | Front Pike – Vertical 360° Rotation – Full Twist to Bent Knee – Continuous Spin 720° | `elements/front-pike-vertical-360.html` | `assets/Front Pike Vertical 360.png` (Mixed Duet 2A, DD 2.4) |
 | Front Pike – Vertical 180° Rotation – 1/2 Twist to Bent Knee – Continuous Spin 720° | `elements/front-pike-vertical-180.html` | `assets/Front Pike Vertical 180.png` (Mixed Duet 2B, DD 2.2) |
 
-The same 8-page document also confirmed (with matching diagrams) all 5 Team Technical elements that already had video from the earlier YouTube pass — Flying Fish Hybrid Spinning 180° (1A), Vertical Full Twist… (2A), Two Fouetté Rotations… (3A), Butterfly Hybrid (4), Rocket Split Bent Knee Twirl Hybrid (5A) — so those were left as video-only rather than duplicating media.
+**2027 Team Technical update:** The five superseded Team Technical skills were replaced by all ten Open Team TRE variants in the same World Aquatics list (1A–5B). Each page now has its official diagram, code/DD, source-page link, official description, and the matching YouTube demonstration.
 
 **Update:** `Thrust Continuous Spin 360°` is resolved too — this page's own badges read "1B / DD 2.1," an exact code+DD match to the Solo sheet's "1B – Thrust Spinning 360° / DD 2.1," confirming it's the same element under a more generic site label. Image added (`assets/Thrust Continuous Spin 360.png`); no video found under either name.
 
-### Still open (2 of 28)
+### Still open (2 current source gaps)
 
 | Skill | File | Status |
 |---|---|---|

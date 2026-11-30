@@ -50,9 +50,14 @@
   { "title": "Front Pike – Vertical 180° Rotation – 1/2 Twist to Bent Knee – Continuous Spin 720° (DD: 2.2)", "url": "elements/front-pike-vertical-180.html", "category": "Elements — Mixed Duet Technical" },
   { "title": "Manta Ray Half Twist (DD: 3.0)", "url": "elements/manta-ray-half-twist.html", "category": "Elements — Mixed Duet Technical" },
 
-  { "title": "Flying Fish Hybrid Spinning 180°", "url": "elements/flying-fish-hybrid-spinning.html", "category": "Elements — Team Technical" },
-  { "title": "Vertical - Full Twist to Bent Knee - Full Twist to Vertical – Open 180° - Walkout", "url": "elements/vertical-full-twist.html", "category": "Elements — Team Technical" },
-  { "title": "Two Fouetté Rotations – Vertical – Continuous Spin 720°", "url": "elements/two-fouette-rotations.html", "category": "Elements — Team Technical" },
-  { "title": "Butterfly Hybrid", "url": "elements/butterfly-hybrid.html", "category": "Elements — Team Technical" },
-  { "title": "Rocket Split Bent Knee Twirl Hybrid", "url": "elements/rocket-split-twirl-hybrid.html", "category": "Elements — Team Technical" }
+  { "title": "Fouetté 540° Helicopter (DD: 2.2)", "url": "elements/fouette-540-helicopter.html", "category": "Elements — Team Technical" },
+  { "title": "Fouetté 360° Helicopter (DD: 1.9)", "url": "elements/fouette-360-helicopter.html", "category": "Elements — Team Technical" },
+  { "title": "Cyclone Full Twist (DD: 2.8)", "url": "elements/cyclone-full-twist.html", "category": "Elements — Team Technical" },
+  { "title": "Cyclone Half Twist (DD: 2.6)", "url": "elements/cyclone-half-twist.html", "category": "Elements — Team Technical" },
+  { "title": "Thrust Spin 360° (DD: 2.1)", "url": "elements/thrust-spin-360.html", "category": "Elements — Team Technical" },
+  { "title": "Thrust Spin 180° (DD: 1.9)", "url": "elements/thrust-spin-180.html", "category": "Elements — Team Technical" },
+  { "title": "Rocket Split Spin 360° (DD: 2.4)", "url": "elements/rocket-split-spin-360.html", "category": "Elements — Team Technical" },
+  { "title": "Rocket Split Spin 180° (DD: 2.3)", "url": "elements/rocket-split-spin-180.html", "category": "Elements — Team Technical" },
+  { "title": "Elaris Pattern Change Combined Spin 720° (DD: 3.4)", "url": "elements/elaris-pattern-change-combined-spin-720.html", "category": "Elements — Team Technical" },
+  { "title": "Elaris Pattern Change Combined Spin 360° (DD: 3.2)", "url": "elements/elaris-pattern-change-combined-spin-360.html", "category": "Elements — Team Technical" }
 ]
